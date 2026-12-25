@@ -1,17 +1,26 @@
-# Phoneway Electronics Toolkit 1.4.0
+<div align="center">
+
+# **electronics-toolkit**
+
+## **Phoneway Electronics Toolkit 1.4.0**
 
 **Free Windows electronics calculator for Ohm's law, resistor color codes, PCB traces, batteries, and circuit design.**
 
 Phoneway Electronics Toolkit is a native offline Windows x64 app from Phoneway Technical Institute. Download the portable EXE, open it, and calculate without an installer or administrator rights.
 
-[Download Electronics Toolkit EXE](https://github.com/Phoneway/electronics-toolkit/releases/latest) · [All Phoneway tools](https://github.com/Phoneway/phoneway-open-source) · [MIT License](LICENSE)
+**Repository:** **[Phoneway/electronics-toolkit](https://github.com/Phoneway/electronics-toolkit)**
 
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-00599C?logo=cplusplus&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-2ea44f)
-![Release](https://img.shields.io/github/v/release/Phoneway/electronics-toolkit)
+[![Download EXE](https://img.shields.io/badge/DOWNLOAD-EXE-D4AF37?style=for-the-badge&logo=windows&logoColor=111111)](https://github.com/Phoneway/electronics-toolkit/releases/latest)
+[![All Phoneway tools](https://img.shields.io/badge/ALL-PHONEWAY%20TOOLS-111111?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/Phoneway/phoneway-open-source)
+[![MIT License](https://img.shields.io/badge/LICENSE-MIT-D4AF37?style=for-the-badge)](LICENSE)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-111111?style=for-the-badge&logo=windows&logoColor=D4AF37)
+![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-111111?style=for-the-badge&logo=cplusplus&logoColor=D4AF37)
+![Release](https://img.shields.io/github/v/release/Phoneway/electronics-toolkit?style=for-the-badge&color=D4AF37&labelColor=111111)
 
 ![Phoneway Electronics Toolkit Windows calculator](docs/screenshots/app.png)
+
+</div>
 
 ## Features
 
