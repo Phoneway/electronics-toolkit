@@ -1,10 +1,43 @@
 # Phoneway Electronics Toolkit 1.4.0
 
-PHONEWAY TECHNICAL INSTITUTE
+**Free Windows electronics calculator for Ohm's law, resistor color codes, PCB traces, batteries, and circuit design.**
 
-Free native Windows x64 electronics calculator. Download the portable EXE from [GitHub Releases](https://github.com/Phoneway/electronics-toolkit/releases/latest). Runs on Windows 10 x64, Windows 11 x64, and later Windows. No installer and no administrator rights.
+Phoneway Electronics Toolkit is a native offline Windows x64 app from Phoneway Technical Institute. Download the portable EXE, open it, and calculate without an installer or administrator rights.
 
-![Phoneway Electronics Toolkit](docs/screenshots/app.png)
+[Download Electronics Toolkit EXE](https://github.com/Phoneway/electronics-toolkit/releases/latest) · [All Phoneway tools](https://github.com/Phoneway/phoneway-open-source) · [MIT License](LICENSE)
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0078D4?logo=windows&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-20%20Win32-00599C?logo=cplusplus&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-2ea44f)
+![Release](https://img.shields.io/github/v/release/Phoneway/electronics-toolkit)
+
+![Phoneway Electronics Toolkit Windows calculator](docs/screenshots/app.png)
+
+## Features
+
+- 51 electronics calculators with live results
+- Ohm's law, resistor color codes, SMD markings, and EIA-96
+- Voltage divider, LED resistor, capacitors, batteries, and PCB estimates
+- Search, history, print, PDF/text report export
+- Dark theme and Light toggle
+- Portable EXE for Windows 10 x64, Windows 11 x64, and later Windows
+
+## Download
+
+Get `PhonewayElectronicsToolkit.exe` from [GitHub Releases](https://github.com/Phoneway/electronics-toolkit/releases/latest).
+
+## FAQ
+
+**Does it need an installer?** No. The release is a portable Windows EXE.  
+**Does it work offline?** Yes. No account or network connection is required.  
+**Which Windows versions are supported?** Windows 10 x64, Windows 11 x64, and later Windows.
+
+## Keywords
+
+Windows electronics calculator, free Ohm's law calculator, resistor color code tool, SMD resistor calculator, PCB trace calculator, battery estimator, Phoneway Electronics Toolkit.
+
+---
+
 
 Native offline Windows x64 development build. Runs on Windows 10 x64, Windows 11 x64, and later Windows. The portable executable uses only Windows system DLLs and has a statically linked C++ runtime. No installation or network connection is required. Open `PhonewayElectronicsToolkit.exe`, select a calculator and enter values. The result updates as fields change; use the unit selectors to enter engineering units. Scientific notation and decimal points are accepted. Blank fields are permitted when solving for an unknown or omitting an optional network component. Select the output text to copy it.
 
